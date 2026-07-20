@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FitLife Gym & Fitness Center</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#eef3f8;
+color:#333;
+line-height:1.7;
+}
+
+header{
+background:linear-gradient(90deg,#0d47a1,#1976d2);
+color:white;
+padding:25px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+header h1{
+font-size:42px;
+letter-spacing:2px;
+}
+
+header p{
+font-size:20px;
+margin-top:10px;
+}
+
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+.hero{
+width:90%;
+margin:30px auto;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 6px 20px rgba(0,0,0,.2);
+}
+
+.hero img{
+width:100%;
+height:auto;
+display:block;
+border-radius:0;
+}
+
+.hero-text{
+padding:30px;
+text-align:center;
+}
+
+.hero-text h2{
+font-size:36px;
+color:#0d47a1;
+margin-bottom:15px;
+}
+
+.hero-text p{
+font-size:19px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#0d47a1;
+color:white;
+padding:12px 28px;
+text-decoration:none;
+border-radius:30px;
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#1976d2;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+.section{
+background:white;
+padding:30px;
+margin-top:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.section h2{
+color:#0d47a1;
+font-size:32px;
+margin-bottom:20px;
+border-left:6px solid #0d47a1;
+padding-left:15px;
+}
+
+.section p{
+font-size:18px;
+margin-bottom:15px;
+}
+
+.programs{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:#f8f9fa;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#1565c0;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:16px;
+}
+
+.small-image{
+display:block;
+width:70%;
+max-width:700px;
+margin:30px auto;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+font-size:18px;
+}
+
+table,th,td{
+border:1px solid #bbb;
+}
+
+th{
+background:#1565c0;
+color:white;
+}
+
+th,td{
+padding:14px;
+text-align:center;
+}
+
+tr:nth-child(even){
+background:#f5f5f5;
+}
+
+ul,ol,dl{
+margin-left:25px;
+font-size:18px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+footer p{
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header id="top">
+
+<h1>💪 FitLife Gym & Fitness Center</h1>
+
+<p>Transform Your Body • Transform Your Life</p>
+
+</header>
+
+<!-- Navigation -->
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#programs">Programs</a>
+
+<a href="#schedule">Schedule</a>
+
+<a href="#contact">Contact</a>
+
+<a href="https://www.bodybuilding.com/" target="_blank">Fitness Tips</a>
+
+</nav>
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+<img src="images/gym1.jpg" alt="Fitness Banner">
+
+<div class="hero-text">
+
+<h2>Welcome to FitLife Gym</h2>
+
+<p>
+Start your fitness journey with expert trainers,
+modern equipment and customized workout plans.
+Your health is our priority.
+</p>
+
+<a href="#programs" class="btn">Join Now</a>
+
+</div>
+
+</div>
+
+<div class="container">
+
+<!-- About Section -->
+
+<div class="section" id="about">
+
+<h2>🏋️ About Our Gym</h2>
+
+<p>
+FitLife Gym is dedicated to helping people achieve a healthy lifestyle through professional fitness training, balanced nutrition, and consistent motivation.
+</p>
+
+<p>
+Our experienced trainers guide members with personalized workout plans, strength training, cardio sessions, yoga, and fitness assessments to help them reach their goals safely and effectively.
+</p>
+
+</div>
+
+<!-- Training Programs -->
+
+<div class="section" id="programs">
+
+<h2>💪 Our Training Programs</h2>
+
+<div class="programs">
+
+<div class="card">
+<h3>🏋 Weight Training</h3>
+<p>Build muscle and improve strength.</p>
+</div>
+
+<div class="card">
+<h3>❤️ Cardio</h3>
+<p>Improve heart health and stamina.</p>
+</div>
+
+<div class="card">
+<h3>🧘 Yoga</h3>
+<p>Increase flexibility and reduce stress.</p>
+</div>
+
+<div class="card">
+<h3>🔥 CrossFit</h3>
+<p>High-intensity workouts for endurance.</p>
+</div>
+
+</div>
+
+<img src="images/gym2.jpg" class="small-image" alt="Training">
+
+</div>
+
+<!-- Weekly Schedule -->
+
+<div class="section" id="schedule">
+
+    <h2>📅 Weekly Workout Schedule</h2>
+    
+    <table>
+    
+    <tr>
+    <th>Day</th>
+    <th>Workout</th>
+    <th>Time</th>
+    </tr>
+    
+    <tr>
+    <td>Monday</td>
+    <td>Chest & Triceps</td>
+    <td>6:00 PM - 7:30 PM</td>
+    </tr>
+    
+    <tr>
+    <td>Tuesday</td>
+    <td>Back & Biceps</td>
+    <td>6:00 PM - 7:30 PM</td>
+    </tr>
+    
+    <tr>
+    <td>Wednesday</td>
+    <td>Cardio & Core</td>
+    <td>6:00 PM - 7:00 PM</td>
+    </tr>
+    
+    <tr>
+    <td>Thursday</td>
+    <td>Shoulders</td>
+    <td>6:00 PM - 7:30 PM</td>
+    </tr>
+    
+    <tr>
+    <td>Friday</td>
+    <td>Leg Workout</td>
+    <td>6:00 PM - 7:30 PM</td>
+    </tr>
+    
+    <tr>
+    <td>Saturday</td>
+    <td>Full Body Workout</td>
+    <td>7:00 AM - 8:30 AM</td>
+    </tr>
+    
+    </table>
+    
+    </div>
+    
+    <!-- Nutrition -->
+    
+    <div class="section">
+    
+    <h2>🥗 Nutrition Tips</h2>
+    
+    <dl>
+    
+    <dt><b>Protein</b></dt>
+    <dd>Helps in muscle growth and recovery after workouts.</dd>
+    
+    <dt><b>Carbohydrates</b></dt>
+    <dd>Provide energy for training and daily activities.</dd>
+    
+    <dt><b>Healthy Fats</b></dt>
+    <dd>Support overall health and hormone balance.</dd>
+    
+    <dt><b>Water</b></dt>
+    <dd>Stay hydrated before, during, and after exercise.</dd>
+    
+    </dl>
+    
+    </div>
+    
+    <!-- Workout Routine -->
+    
+    <div class="section">
+    
+    <h2>🏃 Daily Workout Routine</h2>
+    
+    <ol>
+    
+    <li>Warm-Up
+        <ol>
+            <li>Stretching</li>
+            <li>Light Jogging</li>
+        </ol>
+    </li>
+    
+    <li>Main Workout
+        <ol>
+            <li>Strength Training</li>
+            <li>Cardio Exercises</li>
+        </ol>
+    </li>
+    
+    <li>Cool Down
+        <ol>
+            <li>Walking</li>
+            <li>Breathing Exercises</li>
+        </ol>
+    </li>
+    
+    </ol>
+    
+    </div>
+    
+    <!-- Gym Facilities -->
+    
+    <div class="section">
+    
+    <h2>🏢 Gym Facilities</h2>
+    
+    <ul>
+    
+    <li>Fitness Equipment
+        <ul>
+            <li>Dumbbells</li>
+            <li>Barbells</li>
+            <li>Treadmills</li>
+            <li>Exercise Bikes</li>
+        </ul>
+    </li>
+    
+    <li>Member Services
+        <ul>
+            <li>Locker Room</li>
+            <li>Changing Room</li>
+            <li>Parking Area</li>
+            <li>Personal Trainer</li>
+        </ul>
+    </li>
+    
+    </ul>
+    
+    </div>
+    
+    <!-- Contact -->
+    
+    <div class="section" id="contact">
+    
+    <h2>📞 Contact Us</h2>
+    
+    <p>
+    📧 Email :
+    <a href="mailto:fitlifegym@gmail.com">
+    fitlifegym@gmail.com
+    </a>
+    </p>
+    
+    <p>
+    📱 Phone :
+    <a href="tel:+919876543210">
+    +91 9876543210
+    </a>
+    </p>
+    
+    <p>
+    🌐 Visit Our Fitness Partner :
+    <a href="https://www.bodybuilding.com/" target="_blank">
+    Bodybuilding.com
+    </a>
+    </p>
+    
+    <p>
+    
+    <a href="images/gym1.jpg">
+    
+    <img src="images/gym1.jpg"
+    style="width:250px;border-radius:15px;">
+    
+    </a>
+    
+    </p>
+    
+    <p>
+    
+    <a href="#top" class="btn">
+    ⬆ Back to Top
+    </a>
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    <!-- Footer -->
+    
+    <footer>
+    
+    <p><b>FitLife Gym & Fitness Center</b></p>
+    
+    <p>
+    💪 Strong Body • Strong Mind • Healthy Life
+    </p>
+    
+    <p>
+    
+    Designed by Srikar using HTML5
+    
+    </p>
+    
+    </footer>
+    
+    </body>
+    
+    </html>
